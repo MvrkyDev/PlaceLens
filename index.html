@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PlaceLens</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><header><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l8-4 8 4-8 4z M4 7v10l8 4 8-4V7 M12 11v10"/></svg>PlaceLens<span class="beta">Beta</span><span class="local">Runs locally</span></header>
+<small>Place inspector</small><h1>Explore a saved Roblox place</h1><p>Find objects, inspect properties and read scripts without opening Studio.</p>
+<section><form id="form"><div class="row"><label>Binary place or model<input id="place" type="file" accept=".rbxl,.rbxm" ></label></div><p class="hint">Choose a binary .rbxl or .rbxm file. The report includes script text, so keep it private.</p><div class="actions"><button id="run">Open place →</button><span id="status" role="status"></span></div></form></section>
+<section id="result"></section><footer>Your save stays untouched. Script text is never run.</footer>
+<div class="actions"><a href="license" target="_blank" rel="noreferrer">MIT licence</a><a href="licences" target="_blank" rel="noreferrer">Runtime licences</a><button type="button" id="quit">Quit PlaceLens</button></div></main></body></html>
